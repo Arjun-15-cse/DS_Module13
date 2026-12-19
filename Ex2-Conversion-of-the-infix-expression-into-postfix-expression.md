@@ -49,7 +49,7 @@ public class BinaryStrings {
     }
 }
 ```
-## ouput:
+## output:
 
 <img width="986" height="313" alt="image" src="https://github.com/user-attachments/assets/0e5b012d-cd1b-409f-bffd-ce7ecfa51ebc" />
 
